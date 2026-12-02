@@ -15,14 +15,6 @@ Engineering student in Computer Engineering and Artificial Intelligence at ENSAM
 
 ## Selected work
 
-### Blood Donation Matcher
-
-Team project with Youness Sbia that turns a hospital's urgent blood request into a targeted alert, built with Java, Spring Boot, PostgreSQL, and React.
-
-- Notifies only donors who are compatible, eligible, and nearby.
-- Widens the search automatically if too few donors respond.
-- [Live demo](https://bloodmatcher-bice.vercel.app) | [Repository](https://github.com/amine-telouani/bloodmatcher)
-
 ### Synthetic Image Detector
 
 Dual-branch computer vision model combining an RGB CNN with an FFT frequency-map branch before classification.
@@ -30,6 +22,14 @@ Dual-branch computer vision model combining an RGB CNN with an FFT frequency-map
 - Accuracy improved from **94.42%** with the CNN baseline to **95.11%** with the dual-branch model.
 - Uses Grad-CAM to inspect which image regions influence predictions.
 - [Live demo](https://deepfake-detector-c4cdq8sjhqywu5y8zgjgak.streamlit.app/) | [Repository](https://github.com/amine-telouani/deepfake-detector)
+
+### Blood Donation Matcher
+
+Team project with Youness Sbia that turns a hospital's urgent blood request into a targeted alert, built with Java, Spring Boot, PostgreSQL, and React.
+
+- Notifies only donors who are compatible, eligible, and nearby.
+- Widens the search automatically if too few donors respond.
+- [Live demo](https://bloodmatcher-bice.vercel.app) | [Repository](https://github.com/amine-telouani/bloodmatcher)
 
 ### Scopus Bibliometric AI Agent
 
