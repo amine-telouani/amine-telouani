@@ -15,6 +15,14 @@ Engineering student in Computer Engineering and Artificial Intelligence at ENSAM
 
 ## Selected work
 
+### Blood Donation Matcher
+
+Team project with Youness Sbia that turns a hospital's urgent blood request into a targeted alert, built with Java, Spring Boot, PostgreSQL, and React.
+
+- Notifies only donors who are compatible, eligible, and nearby.
+- Widens the search automatically if too few donors respond.
+- [Live demo](https://bloodmatcher-bice.vercel.app) | [Repository](https://github.com/amine-telouani/bloodmatcher)
+
 ### Synthetic Image Detector
 
 Dual-branch computer vision model combining an RGB CNN with an FFT frequency-map branch before classification.
@@ -51,11 +59,11 @@ Team project with Youness Sbia using Laravel and React.
 | Languages | AI and ML | Web | Data |
 | --- | --- | --- | --- |
 | Python | Deep Learning | React | Scopus API |
-| JavaScript | CNNs | FastAPI | OpenAlex |
-| PHP | Computer Vision | Laravel | Excel export |
-| 6502 Assembly | Grad-CAM | REST APIs |  |
-|  | FFT analysis | JWT |  |
-|  | Regression |  |  |
+| Java | CNNs | FastAPI | OpenAlex |
+| JavaScript | Computer Vision | Spring Boot | Excel export |
+| PHP | Grad-CAM | Laravel | PostgreSQL |
+| 6502 Assembly | FFT analysis | REST APIs |  |
+|  | Regression | JWT |  |
 |  | Clustering |  |  |
 
 ## Experience and activities
